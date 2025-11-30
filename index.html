@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>DUJAFY</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app">
+    <header>
+      <h1>صوت الحب</h1>
+      <p class="subtitle"> Sorry Spotify , Sorry Youtube , DUJAFY is better </p>
+    </header>
+
+    <main>
+      <section class="now-playing">
+        <img id="cover" src="song-cover.jpg" alt="صورة الأغنية" />
+        <div class="track-info">
+          <h2 id="title">اغاني الاسبوع</h2>
+          <p id="artist">الفنان: ayoub lmejnoun</p>
+          <div class="controls">
+            <button id="prev" title="السابق">⏮</button>
+            <button id="play" title="تشغيل/إيقاف">▶️</button>
+            <button id="next" title="التالي">⏭</button>
+          </div>
+
+          <div class="progress-wrap">
+            <input id="progress" type="range" min="0" max="100" value="0" />
+            <div class="time">
+              <span id="current">0:00</span>
+              <span id="duration">0:00</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="playlist">
+        <h3>اغاني الاسبوع</h3>
+        <ul id="tracks">
+          <!-- Each item has data-src attribute pointing to audio file -->
+          <li class="track" data-src="sample1.mp3" data-title="bnti khtari li bghiti" data-artist="أنت يا حبيبي lalat lbnat">
+            <img src="song-cover.jpg" alt="cover" />
+            <div class="meta">
+              <strong>lkbida diali</strong>
+              <span>أنت يا حبيبي</span>
+            </div>
+            <button class="play-btn">▶</button>
+          </li>
+          <li class="track" data-src="sample2.mp3" data-title="مقطع ثاني" data-artist="فنان ثاني">
+            <img src="song-cover.jpg" alt="cover" />
+            <div class="meta">
+              <strong>مقطع ثاني</strong>
+              <span>eh ya leila eh ya 2albi</span>
+            </div>
+            <button class="play-btn">▶</button>
+          </li>
+        </ul>
+        <p class="hint">knbghiiiiiiiiiiiiiiiiiiiiiiiiik</p>
+      </section>
+    </main>
+
+    <audio id="audio"></audio>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
